@@ -1,0 +1,6 @@
+{
+  "name": "Meeting Agenda Generator",
+  "description": "Upload DOCX or Markdown documents to instantly craft structured, time-boxed meeting agendas with topic summaries, action items, stakeholders, interactive facilitator timer simulators, and professional calendar invite exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
